@@ -234,3 +234,7 @@ Bu depo size değer kattıysa, büyümesini desteklemek için şu standart açı
 
 ---
 *Bu depo, yapılandırılmış öğrenmenin gücünün ve mimarı Bahattin Yunus Çetin'in vizyonunun bir kanıtıdır. Üst düzey teknoloji eğitimini demokratikleştirmek amacıyla BTK Akademi çerçevesiyle sinerji içinde geliştirilmiştir.*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
